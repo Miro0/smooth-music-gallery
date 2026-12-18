@@ -18,6 +18,7 @@ fi
 PACKAGE_FILE="$ROOT_DIR/package.json"
 PLUGIN_FILE="$ROOT_DIR/smooth-music-gallery.php"
 README_FILE="$ROOT_DIR/readme.txt"
+SBUNDLE_FILE="$ROOT_DIR/.sbundle.json"
 
 CURRENT_VERSION="$(sed -nE "s/^[[:space:]]*\\*[[:space:]]*Version:[[:space:]]*([^[:space:]]+).*$/\\1/p" "$PLUGIN_FILE" | head -n 1)"
 
@@ -30,6 +31,11 @@ perl -0pi -e 's/"version":\s*"[^"]+"/"version": "'"$NEW_VERSION"'"/' "$PACKAGE_F
 perl -0pi -e 's/(\*\s+Version:\s+)[^\s]+/${1}'"$NEW_VERSION"'/g' "$PLUGIN_FILE"
 perl -0pi -e "s/const MUSIC_GALLERY_VERSION = '[^']+';/const MUSIC_GALLERY_VERSION = '$NEW_VERSION';/g" "$PLUGIN_FILE"
 perl -0pi -e 's/^(Stable tag:\s*).*$/${1}'"$NEW_VERSION"'/m' "$README_FILE"
+
+# Keep CDN asset publication aligned with the WordPress plugin release.
+if [[ -f "$SBUNDLE_FILE" ]]; then
+  perl -0pi -e 's/"version":\s*"[^"]+"/"version": "'"$NEW_VERSION"'"/' "$SBUNDLE_FILE"
+fi
 
 echo "Updated release version: $CURRENT_VERSION -> $NEW_VERSION"
 echo

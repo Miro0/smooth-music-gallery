@@ -2516,10 +2516,10 @@
   dependencies:
     "@sinonjs/commons" "^3.0.0"
 
-"@smoothbundle/asset-picker@^2.0.2":
-  version "2.0.2"
-  resolved "https://registry.yarnpkg.com/@smoothbundle/asset-picker/-/asset-picker-2.0.2.tgz#a66cd2e65f7ae1a329c52b89f392eb9b54958851"
-  integrity sha512-2JHEdadGsJT0LIQwQwBmGGbAZISQ5hs2RCJnpiYXI7uqKDfiDnJRUxC5LExKz8J4i8nIvpbaYNdmKKuQgomu+Q==
+"@smoothbundle/asset-picker@^2.0.3":
+  version "2.0.3"
+  resolved "https://registry.npmjs.org/@smoothbundle/asset-picker/-/asset-picker-2.0.3.tgz#40357da1dd1fbf49ee9bd5684411fd1b1d812cdb"
+  integrity sha512-G3dZUHe9TyMqF642QHWoGt5VNxiao3xiW3DkKekV7cp8ZqM1sCeSXmFDGgTzaFKDaxdDIXGrRJHuA1fAzgYUyg==
   dependencies:
     lucide-react "^0.574.0"
 

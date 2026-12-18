@@ -71,6 +71,7 @@ Main built directories:
 Use existing repository style without introducing new stylistic patterns.
 
 Required behavior for future edits:
+- when preparing a release, synchronize the version in `package.json`, the PHP plugin header and constant, `readme.txt`, and `.sbundle.json`; the CDN asset release must match the plugin version,
 - keep current coding style and formatting conventions as-is,
 - match local style in touched files (JS/React and PHP each follow their current project patterns),
 - avoid unrelated refactors, style rewrites, or mass formatting changes,

@@ -4,7 +4,7 @@ Tags: gallery, music, audio, gutenberg, shortcode
 Requires at least: 5.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.4
+Stable tag: 1.1.5
 Donate link: https://smoothbundle.com/pricing
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -91,6 +91,9 @@ The external service is optional. The plugin works without it by using only the 
 4. Generated shortcode ready to paste into pages.
 
 == Changelog ==
+
+= 1.1.5 =
+* Fixed Smooth Bundle asset selection in the block editor and Shortcode Builder after the asset listing URL change.
 
 = 1.1.3 =
 
